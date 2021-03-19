@@ -18,3 +18,7 @@ Welcome to the 2022InterviewExperience wiki!
 
 ## 游戏引擎开发
 - [20210315腾讯游戏引擎开发一面](https://github.com/TongjiSSERollMan/2022InterviewExperience/wiki/20210315%E8%85%BE%E8%AE%AF%E6%B8%B8%E6%88%8F%E5%BC%95%E6%93%8E%E5%BC%80%E5%8F%91%E4%B8%80%E9%9D%A2)
+
+## 运维
+
+- [20210319腾讯游PCG技术运营一面](https://github.com/TongjiSSERollMan/2022InterviewExperience/wiki/20210319%E8%85%BE%E8%AE%AFPCG%E8%BF%90%E7%BB%B4%E4%B8%80%E9%9D%A2)
